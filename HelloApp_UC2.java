@@ -4,10 +4,11 @@ package org.example;
  * Hello world!
  *
  */
-public class HelloApp_UC1
+public class HelloApp_UC2
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+       String name = args[0];
+       System.out.println("Hello, " + name + "!");
     }
 }
